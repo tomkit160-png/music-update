@@ -1,13 +1,14 @@
 {
-  "version": "2.4.3",
-  "build": 2026121103,
+  "version": "2.4.4",
+  "build": 2026121104,
   "released_at": "2026-12-11",
   "notes": [
     "增强相似歌曲续播、失效音源恢复及长队列记忆",
     "支持本地用户独立搜索历史并保留旧记录",
-    "歌词默认大字居中，优化跨端滚动与桌面关闭稳定性"
+    "歌词默认大字居中，优化跨端滚动与桌面关闭稳定性",
+    "修复 Windows 中文控制台启动编码错误"
   ],
-  "package_url": "app_update_v2.4.3.zip",
-  "sha256": "b3139c913a8fbb442950b8f7b8bc26c6b51858d23a45baa5f3dfb4674dc11b3a",
-  "size_bytes": 205054
+  "package_url": "app_update_v2.4.4.zip",
+  "sha256": "2e96cc4c842039a07cfcf5d0e2fd419bd2300549db33b37d4767637d5aebc573",
+  "size_bytes": 205083
 }
