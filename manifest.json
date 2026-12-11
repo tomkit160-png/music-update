@@ -1,13 +1,11 @@
 {
-  "version": "2.4.0",
-  "build": 2026120903,
-  "released_at": "2026-12-09",
+  "version": "2.4.1",
+  "build": 2026121101,
+  "released_at": "2026-12-11",
   "notes": [
-    "彻底修复iPhone 14 Pro Max等手机底部黑边问题（改用自适应viewport+safe-area+黑色PWA主题底色）",
-    "重构批量导入两阶段智能快搜引擎，大幅提升50+歌单命中率与匹配速度并新增一键重试未匹配",
-    "扩充至410位艺人、524首每日推荐曲库与28套精选歌单，修复15项全端Bug"
+    "优化桌面窄窗口布局、手机首页文字与底部导航，改善键盘焦点显示"
   ],
-  "package_url": "app_update_v2.4.0.zip",
-  "sha256": "02f0ccc426563e276cc202aa2b23c28576690fd8658ad6b0b00b6c5e35d9273f",
-  "size_bytes": 198550
+  "package_url": "app_update_v2.4.1.zip",
+  "sha256": "737c4fceed48c2c6c64b4595899215977a73a5ab59258f2d32d18a74b8a63d20",
+  "size_bytes": 198516
 }
