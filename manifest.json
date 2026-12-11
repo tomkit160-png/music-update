@@ -1,13 +1,12 @@
 {
-  "version": "2.4.6",
-  "build": 2026121106,
+  "version": "2.4.7",
+  "build": 2026121107,
   "released_at": "2026-12-11",
   "notes": [
-    "改善手机浏览器可视区域适配、横屏与安全区域布局",
-    "降低手机歌词页背景渲染开销并保留封面配色",
-    "修复手势取消、进度条操作及主页显示问题"
+    "设备音频自动读取内嵌封面及歌曲信息，支持手动设置封面",
+    "优化手机屏幕适配、连续推荐与音频播放，支持离线导入"
   ],
-  "package_url": "app_update_v2.4.6.zip",
-  "sha256": "d74455fdb0edafe06b2443bf43ff624cc9acf4d31f9d136189ba2393cf60fc8b",
-  "size_bytes": 207340
+  "package_url": "app_update_v2.4.7.zip",
+  "sha256": "e84abc2121dafc3ca5bbf30ad4e2bd1642c9ee61d806d9b8f9f153823b11065a",
+  "size_bytes": 231977
 }
