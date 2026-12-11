@@ -1,11 +1,13 @@
 {
-  "version": "2.4.1",
-  "build": 2026121101,
+  "version": "2.4.2",
+  "build": 2026121102,
   "released_at": "2026-12-11",
   "notes": [
-    "优化桌面窄窗口布局、手机首页文字与底部导航，改善键盘焦点显示"
+    "修复设置页滚动与搜索历史跨设备混用",
+    "新增相似歌曲续播与艺人曲库，修复歌曲版本匹配和队列操作",
+    "优化缓冲卡顿、音源回退与手机格式兼容"
   ],
-  "package_url": "app_update_v2.4.1.zip",
-  "sha256": "737c4fceed48c2c6c64b4595899215977a73a5ab59258f2d32d18a74b8a63d20",
-  "size_bytes": 198516
+  "package_url": "app_update_v2.4.2.zip",
+  "sha256": "b084d768d0534bdc59ac8e1510ec74b180baf32a45a5f013fac76cff9b38c8d2",
+  "size_bytes": 201912
 }
