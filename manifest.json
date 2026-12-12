@@ -1,12 +1,12 @@
 {
-  "version": "2.4.12",
-  "build": 2026121202,
+  "version": "2.4.13",
+  "build": 2026121203,
   "released_at": "2026-12-12",
   "notes": [
-    "修复单行逐字歌词缺失及缩放后键盘布局未恢复",
-    "恢复手机横屏歌词页收藏和相似推荐入口"
+    "减少歌词滚动时重复的布局读取，改善长歌词播放负担",
+    "调整滚动条尺寸缓存与歌词刷新和窗口变化同步"
   ],
-  "package_url": "app_update_v2.4.12.zip",
-  "sha256": "fdef356037222e44953d4ab34be6bebfbff20f51f3674db77414358d916d19b2",
-  "size_bytes": 249102
+  "package_url": "app_update_v2.4.13.zip",
+  "sha256": "4d27aadd1d18c28427d043ef3222804d21bc0cfc5fba63a491f0b64d5b1aaa6c",
+  "size_bytes": 249221
 }
