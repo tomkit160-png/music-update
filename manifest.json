@@ -1,11 +1,11 @@
 {
-  "version": "2.4.24",
-  "build": 2026121307,
+  "version": "2.4.25",
+  "build": 2026121308,
   "released_at": "2026-12-13",
   "notes": [
-    "手机歌词在掉帧时减少整行透明合成和渐变重绘，保留全屏渐隐。播放页更多菜单新增 8 秒歌词刷新测速。"
+    "修正导入歌单误配版本、旧封面地址和音源失效问题，减少大歌单卡顿。支持设备内嵌同步歌词、同名 LRC 和本地曲库封面。"
   ],
-  "package_url": "app_update_v2.4.24.zip",
-  "sha256": "636ebde46fc1b5bf0d7442cf20eae6b8a6409cb57846015da18a080b89af229e",
-  "size_bytes": 280011
+  "package_url": "app_update_v2.4.25.zip",
+  "sha256": "b7c35ab6f1e3cfa8b612f8ea50dfcaaad7fe9e860dd0c699ef9bc85abde072e3",
+  "size_bytes": 282305
 }
