@@ -1,25 +1,32 @@
 {
-  "version": "2.8.0",
-  "build": 2026122601,
+  "version": "2.9.0",
+  "build": 2026122602,
   "released_at": "2026-12-26",
   "notes": [
-    "修复iPhone歌词页与菜单叠层问题：菜单层级提升杜绝进度条穿透、还原隐藏按钮并消除圆角叠框、改用容器内容坐标测量根治歌词跑底，并优化锚点与类原生级联弹簧滚动",
-    "升级三端歌词过滤、对齐与曲库精度：全端拦截Arranger等中英文制作人员行与残缺逐字歌词、增强LRC保首词与译文一对一消费、连续时长扣分杜绝错版无损抢占、缓存键升至v8并隔离偏移时长桶",
-    "全面提速三端网络与稳定性：修复换源混字节、预热歌词参数错误及随机预热缺失，启用HTTP/1.1 Keep-Alive与连接重试、歌词多源并发及离线本地优先，安卓修复进度条卡死并迁移睡眠定时至后台服务，修复顶栏歌词与桌面词故障提示"
+    "根治安卓自动更新无法下载：支持国内多CDN与GitHub Pages自动容灾、本地校验包复用、下载取消/重试及授权限后自动续装",
+    "三端14项体验与稳定性修复：修复iPhone隔空播放AirPlay冲突与无线状态反馈、iOS锁屏缓冲误停与首点手势消耗、后端流缓存截断与安卓同曲恢复过早暂停",
+    "全面安全加固：补全本机CSRF同源防护与安全响应头、音频代理SSRF与跳转Cookie隔离、限制安卓MediaSession外部控制并完成全包病毒与签名体检"
   ],
-  "package_url": "app_update_v2.8.0.zip",
-  "sha256": "1ce16f0084bf4541a6d67c724d8f41181f75b815629a933ab840546dc3086649",
-  "size_bytes": 327822,
+  "package_url": "app_update_v2.9.0.zip",
+  "sha256": "c079339ebf034db36dd00f1c77dd57f545fb34e162c1d7aeefdedab97e7aa47b",
+  "size_bytes": 328812,
   "android": {
-    "version": "2.8.0",
-    "version_code": 20800,
-    "apk_url": "https://github.com/tomkit160-png/music-update/releases/download/v2.8.0/Music-Android-2.8.0.apk",
-    "sha256": "14076c0f5926325fc7fb401a7461f96b99ae2bbcb7ab7f753c7564aee33c874b",
-    "size_bytes": 3034187,
+    "version": "2.9.0",
+    "version_code": 20900,
+    "apk_url": "Music-Android-2.9.0.apk",
+    "apk_mirrors": [
+      "https://fastly.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.9.0.apk",
+      "https://cdn.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.9.0.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.9.0.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.9.0.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.9.0/Music-Android-2.9.0.apk"
+    ],
+    "sha256": "4b27667e8a6257d45b1168a5257fc8751fc26b4f2644ce18e9bdaa108a2afa46",
+    "size_bytes": 3050571,
     "notes": [
-      "修复iPhone歌词页与菜单叠层问题：菜单层级提升杜绝进度条穿透、还原隐藏按钮并消除圆角叠框、改用容器内容坐标测量根治歌词跑底，并优化锚点与类原生级联弹簧滚动",
-      "升级三端歌词过滤、对齐与曲库精度：全端拦截Arranger等中英文制作人员行与残缺逐字歌词、增强LRC保首词与译文一对一消费、连续时长扣分杜绝错版无损抢占、缓存键升至v8并隔离偏移时长桶",
-      "全面提速三端网络与稳定性：修复换源混字节、预热歌词参数错误及随机预热缺失，启用HTTP/1.1 Keep-Alive与连接重试、歌词多源并发及离线本地优先，安卓修复进度条卡死并迁移睡眠定时至后台服务，修复顶栏歌词与桌面词故障提示"
+      "根治安卓自动更新无法下载：支持国内多CDN与GitHub Pages自动容灾、本地校验包复用、下载取消/重试及授权限后自动续装",
+      "三端14项体验与稳定性修复：修复iPhone隔空播放AirPlay冲突与无线状态反馈、iOS锁屏缓冲误停与首点手势消耗、后端流缓存截断与安卓同曲恢复过早暂停",
+      "全面安全加固：补全本机CSRF同源防护与安全响应头、音频代理SSRF与跳转Cookie隔离、限制安卓MediaSession外部控制并完成全包病毒与签名体检"
     ]
   }
 }
