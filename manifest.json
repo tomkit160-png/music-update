@@ -1,36 +1,33 @@
 {
-  "version": "2.11.0",
-  "build": 2026122701,
+  "version": "2.12.0",
+  "build": 2026122702,
   "released_at": "2026-12-27",
   "notes": [
-    "优化搜索结果、长歌单、播放队列和歌词滚动，修复暂停接收、重复结果与播放顺序问题。",
-    "启动时提示新版，可查看更新内容、立即更新或暂时保留。慢线路自动切换，安装前核对签名和版本。",
-    "访客可听歌和查看喜欢、歌单。最近播放与搜索记录独立保存，主机本地文件不再对访客开放。",
-    "优化长列表、歌词跟随和小屏布局。安卓按需访问媒体，拒绝可选权限仍可在线听歌。"
+    "艺人主页搜索直查全作品曲库，无需先点加载更多，支持歌手/嘉宾匹配、同名版本区分与一键清空复原。",
+    "切歌衔接与预加载全面提速：解析下一首期间保持当前播放不断声，随机播放与预热目标一致，歌词与封面切换不闪烁。",
+    "修复多端高刷新率动画、待播列表重绘跳滚、高亮扫描与 EQ/音量交互问题，三端操作更流畅。"
   ],
-  "package_url": "app_update_v2.11.0.zip",
-  "sha256": "1e01449a8429fc862ee463768dd54efee9ec142e7be1dcf04c4329a9431d27a0",
-  "size_bytes": 332017,
+  "package_url": "app_update_v2.12.0.zip",
+  "sha256": "692c550a44aef4c730f755bb820079501edc691ca367f31c4295aa6c81549ff8",
+  "size_bytes": 332846,
   "android": {
-    "version": "2.11.0",
-    "version_code": 21100,
-    "apk_url": "Music-Android-2.11.0.apk",
+    "version": "2.12.0",
+    "version_code": 21200,
+    "apk_url": "Music-Android-2.12.0.apk",
     "apk_mirrors": [
-      "https://fastly.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.11.0.apk",
-      "https://cdn.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.11.0.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.11.0.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.11.0.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.11.0/Music-Android-2.11.0.apk"
+      "https://fastly.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.12.0.apk",
+      "https://cdn.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.12.0.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.12.0.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.12.0.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.12.0/Music-Android-2.12.0.apk"
     ],
-    "sha256": "c63befef5fb8d6a82a347c8f4e52299d2d34305efae4db4ef742849cc0bb43a1",
+    "sha256": "1aa75cdc7956ee58270bb4a0d92a0760c6de19013fe11dfade95ff26a9b620f7",
     "size_bytes": 3083339,
     "notes": [
-      "修复艺人页键盘弹出时底栏挡住搜索、收起键盘或进入全屏播放后光标手柄残留。",
-      "优化安卓高刷新率适配、播放器重绘和歌词同步，减少大曲库启动与滚动时的等待。",
-      "优化搜索结果、长歌单、播放队列和歌词滚动，修复暂停接收、重复结果与播放顺序问题。",
-      "启动时提示新版，可查看更新内容、立即更新或暂时保留。慢线路自动切换，安装前核对签名和版本。",
-      "访客可听歌和查看喜欢、歌单。最近播放与搜索记录独立保存，主机本地文件不再对访客开放。",
-      "优化长列表、歌词跟随和小屏布局。安卓按需访问媒体，拒绝可选权限仍可在线听歌。"
+      "艺人主页作品搜索直查全作品曲库，无需反复点击加载更多；支持版本与专辑区分徽章、去抖取消、失败重试与清空复原，并保持输入法光标不残留。",
+      "优化切歌预载：同步预热下一首封面、图片缓存与动态色板，切换播放模式后立即重算预载，色板提取改用自适应降采样与 RGB_565。",
+      "修复高刷新率与交互问题：黑胶与骨架屏切后台停止空转，底栏按压与 EQ/跟唱推子/弹窗手势闭包状态隔离，音量滑条精准拉满，歌词与封面绘制去每帧对象分配。",
+      "Web/桌面端同步升级：切歌解析期间保持不断声、随机播放与预热目标对齐、歌词与封面切换不闪烁、艺人搜索支持嘉宾歌手与同名专辑区分。"
     ]
   }
 }
