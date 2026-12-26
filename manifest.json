@@ -1,32 +1,36 @@
 {
-  "version": "2.9.0",
-  "build": 2026122602,
-  "released_at": "2026-12-26",
+  "version": "2.11.0",
+  "build": 2026122701,
+  "released_at": "2026-12-27",
   "notes": [
-    "根治安卓自动更新无法下载：支持国内多CDN与GitHub Pages自动容灾、本地校验包复用、下载取消/重试及授权限后自动续装",
-    "三端14项体验与稳定性修复：修复iPhone隔空播放AirPlay冲突与无线状态反馈、iOS锁屏缓冲误停与首点手势消耗、后端流缓存截断与安卓同曲恢复过早暂停",
-    "全面安全加固：补全本机CSRF同源防护与安全响应头、音频代理SSRF与跳转Cookie隔离、限制安卓MediaSession外部控制并完成全包病毒与签名体检"
+    "优化搜索结果、长歌单、播放队列和歌词滚动，修复暂停接收、重复结果与播放顺序问题。",
+    "启动时提示新版，可查看更新内容、立即更新或暂时保留。慢线路自动切换，安装前核对签名和版本。",
+    "访客可听歌和查看喜欢、歌单。最近播放与搜索记录独立保存，主机本地文件不再对访客开放。",
+    "优化长列表、歌词跟随和小屏布局。安卓按需访问媒体，拒绝可选权限仍可在线听歌。"
   ],
-  "package_url": "app_update_v2.9.0.zip",
-  "sha256": "c079339ebf034db36dd00f1c77dd57f545fb34e162c1d7aeefdedab97e7aa47b",
-  "size_bytes": 328812,
+  "package_url": "app_update_v2.11.0.zip",
+  "sha256": "1e01449a8429fc862ee463768dd54efee9ec142e7be1dcf04c4329a9431d27a0",
+  "size_bytes": 332017,
   "android": {
-    "version": "2.9.0",
-    "version_code": 20900,
-    "apk_url": "Music-Android-2.9.0.apk",
+    "version": "2.11.0",
+    "version_code": 21100,
+    "apk_url": "Music-Android-2.11.0.apk",
     "apk_mirrors": [
-      "https://fastly.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.9.0.apk",
-      "https://cdn.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.9.0.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.9.0.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.9.0.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.9.0/Music-Android-2.9.0.apk"
+      "https://fastly.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.11.0.apk",
+      "https://cdn.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.11.0.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.11.0.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.11.0.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.11.0/Music-Android-2.11.0.apk"
     ],
-    "sha256": "4b27667e8a6257d45b1168a5257fc8751fc26b4f2644ce18e9bdaa108a2afa46",
-    "size_bytes": 3050571,
+    "sha256": "c63befef5fb8d6a82a347c8f4e52299d2d34305efae4db4ef742849cc0bb43a1",
+    "size_bytes": 3083339,
     "notes": [
-      "根治安卓自动更新无法下载：支持国内多CDN与GitHub Pages自动容灾、本地校验包复用、下载取消/重试及授权限后自动续装",
-      "三端14项体验与稳定性修复：修复iPhone隔空播放AirPlay冲突与无线状态反馈、iOS锁屏缓冲误停与首点手势消耗、后端流缓存截断与安卓同曲恢复过早暂停",
-      "全面安全加固：补全本机CSRF同源防护与安全响应头、音频代理SSRF与跳转Cookie隔离、限制安卓MediaSession外部控制并完成全包病毒与签名体检"
+      "修复艺人页键盘弹出时底栏挡住搜索、收起键盘或进入全屏播放后光标手柄残留。",
+      "优化安卓高刷新率适配、播放器重绘和歌词同步，减少大曲库启动与滚动时的等待。",
+      "优化搜索结果、长歌单、播放队列和歌词滚动，修复暂停接收、重复结果与播放顺序问题。",
+      "启动时提示新版，可查看更新内容、立即更新或暂时保留。慢线路自动切换，安装前核对签名和版本。",
+      "访客可听歌和查看喜欢、歌单。最近播放与搜索记录独立保存，主机本地文件不再对访客开放。",
+      "优化长列表、歌词跟随和小屏布局。安卓按需访问媒体，拒绝可选权限仍可在线听歌。"
     ]
   }
 }
