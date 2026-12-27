@@ -1,32 +1,32 @@
 {
-  "version": "2.15.0",
-  "build": 2026122705,
+  "version": "2.16.0",
+  "build": 2026122706,
   "released_at": "2026-12-27",
   "notes": [
-    "修正开头逐字时间、重复句偏移与双语对应。滚动阅读时切换译文和字号可保持当前位置。",
-    "优化长歌词加载与触屏点按反馈，改进共享播放页和桌面歌词跟随。",
-    "改进歌单手动选版、批量选择和导入反馈。更新支持两路并行下载，仍需官方版本核实与完整 SHA-256 校验。"
+    "更新包支持四路竞速，显示实时进度与速度，继续核验官方清单和完整 SHA-256。",
+    "改进音频断流重连、下载完整性检查和弱网切源续播。",
+    "优化电脑与苹果共享页的触控反馈、列表滚动与播放进度刷新。"
   ],
-  "package_url": "app_update_v2.15.0.zip",
-  "sha256": "fc8ae7a66b852d2efa5ecff8b2a112eb4240d242797387298e00e415ae3d84a1",
-  "size_bytes": 343492,
+  "package_url": "app_update_v2.16.0.zip",
+  "sha256": "99a384c468241439c593914a45152d763a0e0405e99798f244e0d49dff25b11d",
+  "size_bytes": 349665,
   "android": {
-    "version": "2.15.0",
-    "version_code": 21500,
-    "apk_url": "Music-Android-2.15.0.apk",
+    "version": "2.16.0",
+    "version_code": 21600,
+    "apk_url": "Music-Android-2.16.0.apk",
     "apk_mirrors": [
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.15.0.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.15.0.apk",
-      "https://fastly.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.15.0.apk",
-      "https://cdn.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.15.0.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.15.0/Music-Android-2.15.0.apk"
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.16.0.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.16.0.apk",
+      "https://fastly.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.16.0.apk",
+      "https://cdn.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.16.0.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.16.0/Music-Android-2.16.0.apk"
     ],
-    "sha256": "b803bcd728f37aaaff200537efe27044c4bbf7623218d3b7a987cb732dccf0be",
-    "size_bytes": 3132491,
+    "sha256": "b6b410a15f142672f280000276c504bfc1904d7a43b0d0c4cf4a860eb9c79587",
+    "size_bytes": 3148875,
     "notes": [
-      "改进更新检查、断流续传与慢速线路切换，显示实时速度。安装前仍核对来源、版本、摘要与签名。",
-      "歌词按下即显示整行半透明圆角框，松手淡出。支持按曲调节逐渐产生的快慢误差。",
-      "改进列表滑动、迷你播放器、资料库搜索和睡眠定时。"
+      "彻底修复更新下载在弱网下反复切源、进度归零、0%假死与5分钟超时问题，胜出镜像下载完立即安装。",
+      "修复歌曲下载长度误判与断流失败，支持断点续传、过期直链自动重试，写完即刻释放队列不卡100%。",
+      "听歌接入128MB磁盘缓存并优化缓冲与卡顿自动恢复；全应用所有可点模块升级前景玻璃按压反馈，逐字歌词零分配更省电更顺滑。"
     ]
   }
 }
