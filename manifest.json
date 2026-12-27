@@ -1,41 +1,41 @@
 {
-  "version": "2.18.0",
-  "build": 2026122801,
+  "version": "2.19.0",
+  "build": 2026122802,
   "released_at": "2026-12-28",
   "notes": [
-    "全新 11 路高速国内镜像并行分片 + 投机重试更新引擎，根治更新超时与中途断流并成倍提速。",
-    "重构主机/手机配对管理员/局域网/公网四级权限边界，公网穿透强制隐藏资料库并支持路径令牌轮换。",
-    "修复 Windows 防火墙 UAC/公用网络放行、热更新目录权限预检、SW 缓存克隆与 25 项双仓真实缺陷。"
+    "优化更新续传与分片收尾，保留原有镜像、并发上限与整包校验。",
+    "改进手机配对、隔空播放提示、键盘操作与多网卡扫码。",
+    "改进长歌单拆分、曲目识别及跨端文件导入。"
   ],
-  "package_url": "app_update_v2.18.0.zip",
-  "sha256": "22324480b21bb1b200eb598212a9790abbaeab4f8ed4a5c176b80129d6019b72",
-  "size_bytes": 364493,
+  "package_url": "app_update_v2.19.0.zip",
+  "sha256": "8e72362fc628031fba1d6439c13d9a15d7b0f687e731302f281902cdf1990f53",
+  "size_bytes": 369775,
   "android": {
-    "version": "2.18.0",
-    "version_code": 21800,
-    "apk_url": "Music-Android-2.18.0.apk",
+    "version": "2.19.0",
+    "version_code": 21900,
+    "apk_url": "Music-Android-2.19.0.apk",
     "apk_mirrors": [
-      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
-      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
-      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
-      "https://quantil.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.18.0.apk",
-      "https://hk.gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
-      "https://gcore.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.18.0.apk",
-      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
-      "https://testingcf.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.18.0.apk",
-      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
-      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.18.0.apk",
-      "https://ghproxy.net/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.18.0.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.18.0.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk"
+      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.19.0/Music-Android-2.19.0.apk",
+      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.19.0/Music-Android-2.19.0.apk",
+      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.19.0/Music-Android-2.19.0.apk",
+      "https://quantil.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.19.0.apk",
+      "https://hk.gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.19.0/Music-Android-2.19.0.apk",
+      "https://gcore.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.19.0.apk",
+      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.19.0/Music-Android-2.19.0.apk",
+      "https://testingcf.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.19.0.apk",
+      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.19.0/Music-Android-2.19.0.apk",
+      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.19.0.apk",
+      "https://ghproxy.net/https://github.com/tomkit160-png/music-update/releases/download/v2.19.0/Music-Android-2.19.0.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.19.0.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.19.0.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.19.0/Music-Android-2.19.0.apk"
     ],
-    "sha256": "09c7233dd6e96c468bdbfae3d8c5dea7e745689c95a963edb5710b5d7832b291",
-    "size_bytes": 3165259,
+    "sha256": "5b37de276b244a408970c73f9e5a0bfff02278e9566de528be0bc04601611959",
+    "size_bytes": 3181643,
     "notes": [
-      "彻底根治更新超时与中途卡断：升级 11 路实测国内高速镜像 + 多节点 256KiB 并行分片（Range 206）+ 慢片/尾包投机重试 + 断点原子续传，国内无 VPN 极速满速直达且 100% 校验通过。",
-      "双端协同修复 25 项深层缺陷：含并发单调进度锁、已完成 .resume 零网络直装、单源伪造共识防劫持、单声道卡拉OK透传、重复曲目点击错位、私网音频重定向拦截及平滑切歌复位。",
-      "电脑端新增完整四级管理员权限模型：主机 6 位一次性配对码授权手机临时管理资料库（12 小时有效可一键撤销）、公网隧道强制仅听歌并支持随时换链，同步修复 Windows 防火墙 UAC 与热更新可写预检。"
+      "恢复资料库前可查看数量和确认替换，并保留恢复前的本地副本。",
+      "修复收藏键冲突、歌单交错编辑、暂停切换及跨端导入问题。",
+      "优化更新断点续传和安装授权返回，保留原有镜像池与签名校验。"
     ]
   }
 }
