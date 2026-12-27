@@ -1,33 +1,32 @@
 {
-  "version": "2.14.0",
-  "build": 2026122704,
+  "version": "2.15.0",
+  "build": 2026122705,
   "released_at": "2026-12-27",
   "notes": [
-    "在播放页的「•••」中逐曲微调歌词。整首错位调提前或延后，越唱越偏调每分钟快慢，点数值归零。",
-    "改进逐字时间、重复段落、快歌滚动、暂停跳转和悬浮歌词同步。切歌淡入淡出更平滑。",
-    "本机管理员可在设置里选择共享歌单、隐藏资料库或暂停访客访问。限制主机文件、更新、导入及人声分离操作，安装前核对官方清单。",
-    "改进表格、JSON、M3U 和 KGL 解析。支持每批 500 首，修复停止后继续匹配和取消全选失效。"
+    "修正开头逐字时间、重复句偏移与双语对应。滚动阅读时切换译文和字号可保持当前位置。",
+    "优化长歌词加载与触屏点按反馈，改进共享播放页和桌面歌词跟随。",
+    "改进歌单手动选版、批量选择和导入反馈。更新支持两路并行下载，仍需官方版本核实与完整 SHA-256 校验。"
   ],
-  "package_url": "app_update_v2.14.0.zip",
-  "sha256": "29960b0f66da845cdd9d760bae3af8846e7f77dba9da855af48bc57f9b5403d9",
-  "size_bytes": 342411,
+  "package_url": "app_update_v2.15.0.zip",
+  "sha256": "fc8ae7a66b852d2efa5ecff8b2a112eb4240d242797387298e00e415ae3d84a1",
+  "size_bytes": 343492,
   "android": {
-    "version": "2.14.0",
-    "version_code": 21400,
-    "apk_url": "Music-Android-2.14.0.apk",
+    "version": "2.15.0",
+    "version_code": 21500,
+    "apk_url": "Music-Android-2.15.0.apk",
     "apk_mirrors": [
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.14.0.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.14.0.apk",
-      "https://fastly.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.14.0.apk",
-      "https://cdn.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.14.0.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.14.0/Music-Android-2.14.0.apk"
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.15.0.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.15.0.apk",
+      "https://fastly.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.15.0.apk",
+      "https://cdn.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.15.0.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.15.0/Music-Android-2.15.0.apk"
     ],
-    "sha256": "f16f48883015776b257288bb3e4cad365e0ce37c48f9c038da23a8d61201826c",
-    "size_bytes": 3099723,
+    "sha256": "b803bcd728f37aaaff200537efe27044c4bbf7623218d3b7a987cb732dccf0be",
+    "size_bytes": 3132491,
     "notes": [
-      "歌词校准支持按曲保存，新增 0.05 秒微调，改进逐字时间、翻译、滚动与点词跳转。",
-      "改善表格、中文编码和多种文本歌单的识别，优化导入和播放页的操作说明。",
-      "限制应用专属播放控制，核对官方更新仓库、安装包身份、版本、摘要和签名。"
+      "改进更新检查、断流续传与慢速线路切换，显示实时速度。安装前仍核对来源、版本、摘要与签名。",
+      "歌词按下即显示整行半透明圆角框，松手淡出。支持按曲调节逐渐产生的快慢误差。",
+      "改进列表滑动、迷你播放器、资料库搜索和睡眠定时。"
     ]
   }
 }
