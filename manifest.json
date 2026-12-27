@@ -1,38 +1,41 @@
 {
-  "version": "2.17.0",
-  "build": 2026122707,
-  "released_at": "2026-12-27",
+  "version": "2.18.0",
+  "build": 2026122801,
+  "released_at": "2026-12-28",
   "notes": [
-    "更新时并行连接官方仓库和国内镜像，直连不可用时由独立镜像交叉核验。",
-    "在电脑设置中准备最新官方 APK，安卓手机连接同一局域网后扫码下载。",
-    "修复待播队列、歌单导入和本地扫描问题，优化小屏操作与桌面窗口。"
+    "全新 11 路高速国内镜像并行分片 + 投机重试更新引擎，根治更新超时与中途断流并成倍提速。",
+    "重构主机/手机配对管理员/局域网/公网四级权限边界，公网穿透强制隐藏资料库并支持路径令牌轮换。",
+    "修复 Windows 防火墙 UAC/公用网络放行、热更新目录权限预检、SW 缓存克隆与 25 项双仓真实缺陷。"
   ],
-  "package_url": "app_update_v2.17.0.zip",
-  "sha256": "f0edce9853537c95c96f1a830d15ae0858a41790a4d90bf92df8d783ab291e23",
-  "size_bytes": 354534,
+  "package_url": "app_update_v2.18.0.zip",
+  "sha256": "22324480b21bb1b200eb598212a9790abbaeab4f8ed4a5c176b80129d6019b72",
+  "size_bytes": 364493,
   "android": {
-    "version": "2.17.0",
-    "version_code": 21700,
-    "apk_url": "Music-Android-2.17.0.apk",
+    "version": "2.18.0",
+    "version_code": 21800,
+    "apk_url": "Music-Android-2.18.0.apk",
     "apk_mirrors": [
-      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.17.0/Music-Android-2.17.0.apk",
-      "https://gcore.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.17.0.apk",
-      "https://hk.gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.17.0/Music-Android-2.17.0.apk",
-      "https://testingcf.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.17.0.apk",
-      "https://quantil.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.17.0.apk",
-      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.17.0/Music-Android-2.17.0.apk",
-      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.17.0.apk",
-      "https://ghproxy.net/https://github.com/tomkit160-png/music-update/releases/download/v2.17.0/Music-Android-2.17.0.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.17.0.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.17.0.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.17.0/Music-Android-2.17.0.apk"
+      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
+      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
+      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
+      "https://quantil.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.18.0.apk",
+      "https://hk.gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
+      "https://gcore.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.18.0.apk",
+      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
+      "https://testingcf.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.18.0.apk",
+      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
+      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.18.0.apk",
+      "https://ghproxy.net/https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.18.0.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.18.0.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.18.0/Music-Android-2.18.0.apk"
     ],
-    "sha256": "5c9605686dd640159be0f38883f8ba851c089bf7f86552298cd47e75bc2355ca",
-    "size_bytes": 3148875,
+    "sha256": "09c7233dd6e96c468bdbfae3d8c5dea7e745689c95a963edb5710b5d7832b291",
+    "size_bytes": 3165259,
     "notes": [
-      "彻底根治国内无 VPN 更新超时与连接中断：内置 8 路已实测高速国内镜像并优先分批竞速，支持裸 https:/ 重定向归一化与独立镜像共识。",
-      "修复坏本地文件拖停队列、206 续传起点错位、播放/下载并发与歌词/歌单/SSRF 边界缺陷，全面升级稳定性。",
-      "优化卡片圆角、列表滚动重组与玻璃按压反馈，并支持从电脑端扫码局域网直传安装最新官方签名 APK。"
+      "彻底根治更新超时与中途卡断：升级 11 路实测国内高速镜像 + 多节点 256KiB 并行分片（Range 206）+ 慢片/尾包投机重试 + 断点原子续传，国内无 VPN 极速满速直达且 100% 校验通过。",
+      "双端协同修复 25 项深层缺陷：含并发单调进度锁、已完成 .resume 零网络直装、单源伪造共识防劫持、单声道卡拉OK透传、重复曲目点击错位、私网音频重定向拦截及平滑切歌复位。",
+      "电脑端新增完整四级管理员权限模型：主机 6 位一次性配对码授权手机临时管理资料库（12 小时有效可一键撤销）、公网隧道强制仅听歌并支持随时换链，同步修复 Windows 防火墙 UAC 与热更新可写预检。"
     ]
   }
 }
