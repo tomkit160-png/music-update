@@ -1,34 +1,33 @@
 {
-  "version": "2.13.0",
-  "build": 2026122703,
+  "version": "2.14.0",
+  "build": 2026122704,
   "released_at": "2026-12-27",
   "notes": [
-    "修复本机代理 Fake-IP 环境下电脑端与 iOS/PWA 无法播歌的 502 故障，彻底移除「当前音源不可用/切换备用音源/无法加载」等打断体验的弹窗，改为后台静默无缝换源。",
-    "植入智能自动寻路引擎（EWMA 实时延迟 + 失败熔断冷却 + 并发竞速恢复），自动优先匹配版本正确、高音质且最快的稳定线路。",
-    "全线升级封面代理与播放/歌词页高清封面（800px–1080px），修复 Safari 开放 Range、整文件 206 缓存、歌词跟唱重排、桌面歌词停表与 Android 歌词离屏模糊掉帧等 24 项稳定性与流畅度问题。",
-    "重构更新检测竞速机制（接入 GitHub 零延迟直连源）并支持三端版本级「暂不更新/暂时保留」持久化，发新版第一时间推送且不重复打扰。"
+    "在播放页的「•••」中逐曲微调歌词。整首错位调提前或延后，越唱越偏调每分钟快慢，点数值归零。",
+    "改进逐字时间、重复段落、快歌滚动、暂停跳转和悬浮歌词同步。切歌淡入淡出更平滑。",
+    "本机管理员可在设置里选择共享歌单、隐藏资料库或暂停访客访问。限制主机文件、更新、导入及人声分离操作，安装前核对官方清单。",
+    "改进表格、JSON、M3U 和 KGL 解析。支持每批 500 首，修复停止后继续匹配和取消全选失效。"
   ],
-  "package_url": "app_update_v2.13.0.zip",
-  "sha256": "ae86f9ba1d27928866fb23d246d2965ab1980d6ee932edf28317afdbfb491358",
-  "size_bytes": 336855,
+  "package_url": "app_update_v2.14.0.zip",
+  "sha256": "29960b0f66da845cdd9d760bae3af8846e7f77dba9da855af48bc57f9b5403d9",
+  "size_bytes": 342411,
   "android": {
-    "version": "2.13.0",
-    "version_code": 21300,
-    "apk_url": "Music-Android-2.13.0.apk",
+    "version": "2.14.0",
+    "version_code": 21400,
+    "apk_url": "Music-Android-2.14.0.apk",
     "apk_mirrors": [
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.13.0.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.13.0.apk",
-      "https://fastly.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.13.0.apk",
-      "https://cdn.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.13.0.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.13.0/Music-Android-2.13.0.apk"
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.14.0.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.14.0.apk",
+      "https://fastly.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.14.0.apk",
+      "https://cdn.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.14.0.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.14.0/Music-Android-2.14.0.apk"
     ],
-    "sha256": "d5270d75fd7370f4e57dbf6f86598ab385ced8f48b63234b8e105d4f7e68dd41",
-    "size_bytes": 3083339,
+    "sha256": "f16f48883015776b257288bb3e4cad365e0ce37c48f9c038da23a8d61201826c",
+    "size_bytes": 3099723,
     "notes": [
-      "全线升级播放页与歌词页高清封面（800px–1080px），修复网易/QQ/酷我/咪咕缩略图放大与低清缓存锁死问题。",
-      "植入智能自动寻路引擎（EWMA 实时延迟 + 失败熔断冷却 + 过期签链自动重解 + 并发优选），切歌与换源更快更稳。",
-      "重构版本更新推送：接入 GitHub 零延迟直连源并修复兜底仓库地址与哈希校验，点「暂时保留」按版本持久化不再重复弹窗，发新版立即推送。",
-      "极致拉满帧率与交互细节：移除歌词页整页离屏与邻行 BlurEffect 掉帧、取色复用 Coil 112px 缩略图、修复删队列清歌词与歌词换源跳回首行等 10+ 项缺陷。"
+      "歌词校准支持按曲保存，新增 0.05 秒微调，改进逐字时间、翻译、滚动与点词跳转。",
+      "改善表格、中文编码和多种文本歌单的识别，优化导入和播放页的操作说明。",
+      "限制应用专属播放控制，核对官方更新仓库、安装包身份、版本、摘要和签名。"
     ]
   }
 }
