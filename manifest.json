@@ -1,38 +1,36 @@
 {
-  "version": "2.21.0",
-  "build": 2026122805,
+  "version": "2.22.0",
+  "build": 2026122806,
   "released_at": "2026-12-28",
   "notes": [
-    "更新时暂避被拒绝或限流的线路，刷新官方清单，末段停滞时更快切换镜像。",
-    "修复歌单导入、搜索建议、艺人曲目、歌词显示和播放操作中的问题。"
+    "避开返回旧清单、异常跳转和持续慢速的更新线路，并发下载停滞时启用备用线路。",
+    "修复歌单解析、录音版本匹配、本地封面、歌词和播放操作中的问题。"
   ],
-  "package_url": "app_update_v2.21.0.zip",
-  "sha256": "d6649e97e45f0c52139f9adcebdfe6278cd5e41476e054d841b3b20ac3f95a6e",
-  "size_bytes": 373803,
+  "package_url": "app_update_v2.22.0.zip",
+  "sha256": "0133c98c889ae27115c1c7b2583cbc78ca0fe75a6a49bd9cc81b511b34101e4c",
+  "size_bytes": 375476,
   "android": {
-    "version": "2.21.0",
-    "version_code": 22100,
-    "apk_url": "Music-Android-2.21.0.apk",
+    "version": "2.22.0",
+    "version_code": 22200,
+    "apk_url": "Music-Android-2.22.0.apk",
     "apk_mirrors": [
-      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
-      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
-      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
-      "https://quantil.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.21.0.apk",
-      "https://gcore.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.21.0.apk",
-      "https://hk.gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
-      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
-      "https://testingcf.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.21.0.apk",
-      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
-      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.21.0.apk",
-      "https://ghproxy.net/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.21.0.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.21.0.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk"
+      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.22.0/Music-Android-2.22.0.apk",
+      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.22.0/Music-Android-2.22.0.apk",
+      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.22.0/Music-Android-2.22.0.apk",
+      "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.22.0.apk",
+      "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.22.0.apk",
+      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.22.0/Music-Android-2.22.0.apk",
+      "https://v6.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.22.0.apk",
+      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.22.0/Music-Android-2.22.0.apk",
+      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.22.0.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.22.0.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.22.0.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.22.0/Music-Android-2.22.0.apk"
     ],
-    "sha256": "e66ca58435fbe692ed8cc9a0f2ef9952296a78e286fbe13fd96a592e2c9af1f1",
+    "sha256": "04a16e309060fdd2cac068b49888f4ebc8d3a8a654e3f3fc5f132d2c62755268",
     "size_bytes": 3181643,
     "notes": [
-      "改进更新线路选择和限流处理，保留多线路下载与完整校验。",
+      "更新时避开旧缓存、重定向异常和慢速线路，保留多源校验。",
       "修复播放与资料库操作中的多个问题。"
     ]
   }
