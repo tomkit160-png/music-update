@@ -1,44 +1,39 @@
 {
-  "version": "2.19.1",
-  "build": 2026122803,
+  "version": "2.20.0",
+  "build": 2026122804,
   "released_at": "2026-12-28",
   "notes": [
-    "支持 KGL 中独立的 FileName 节点和 CDATA 文件名，重复条目只导入一次。",
-    "Android 导入 CSV 时可识别 Artist Name(s) 艺人列。",
-    "优化更新续传与分片收尾，保留原有镜像、并发上限与整包校验。",
-    "改进手机配对、隔空播放提示、键盘操作与多网卡扫码。",
-    "改进长歌单拆分、曲目识别及跨端文件导入。"
+    "改善更新线路切换、弱网续传、缓存复用和安装后提示。",
+    "修复歌单文件解析、编辑冲突和本地封面、歌词识别。"
   ],
-  "package_url": "app_update_v2.19.1.zip",
-  "sha256": "0084d797244e8f268e86293a3fdf6d8e75320d9a47b3ac8c6e64a2800c77f514",
-  "size_bytes": 369907,
+  "package_url": "app_update_v2.20.0.zip",
+  "sha256": "11b1f68e79a2dffb3645f09a92f797039314e2b070c8147b1220de917b137b29",
+  "size_bytes": 371390,
   "android": {
-    "version": "2.19.1",
-    "version_code": 21901,
-    "apk_url": "Music-Android-2.19.1.apk",
+    "version": "2.20.0",
+    "version_code": 22000,
+    "apk_url": "Music-Android-2.20.0.apk",
     "apk_mirrors": [
-      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.19.1/Music-Android-2.19.1.apk",
-      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.19.1/Music-Android-2.19.1.apk",
-      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.19.1/Music-Android-2.19.1.apk",
-      "https://quantil.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.19.1.apk",
-      "https://hk.gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.19.1/Music-Android-2.19.1.apk",
-      "https://gcore.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.19.1.apk",
-      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.19.1/Music-Android-2.19.1.apk",
-      "https://testingcf.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.19.1.apk",
-      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.19.1/Music-Android-2.19.1.apk",
-      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.19.1.apk",
-      "https://ghproxy.net/https://github.com/tomkit160-png/music-update/releases/download/v2.19.1/Music-Android-2.19.1.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.19.1.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.19.1.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.19.1/Music-Android-2.19.1.apk"
+      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
+      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
+      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
+      "https://quantil.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.20.0.apk",
+      "https://hk.gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
+      "https://gcore.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.20.0.apk",
+      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
+      "https://testingcf.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.20.0.apk",
+      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
+      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.20.0.apk",
+      "https://ghproxy.net/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.20.0.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.20.0.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk"
     ],
-    "sha256": "106fada6a6156b79e7e0962bf40759cb25eb4b5ca05d973ea90cb301c6d5b064",
+    "sha256": "28bbc8477d557dbcc5ea8a0dfddcecff6fc288152e0396504de6175a4c537e2e",
     "size_bytes": 3181643,
     "notes": [
-      "修复 CSV 使用 Artist Name(s) 表头时艺人信息丢失的问题。",
-      "恢复资料库前可查看数量和确认替换，并保留恢复前的本地副本。",
-      "修复收藏键冲突、歌单交错编辑、暂停切换及跨端导入问题。",
-      "优化更新断点续传和安装授权返回，保留原有镜像池与签名校验。"
+      "改进更新下载和网络切换，保留多线路下载与完整校验。",
+      "修复播放与资料库操作中的多个问题。"
     ]
   }
 }
