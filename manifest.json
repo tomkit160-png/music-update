@@ -1,37 +1,37 @@
 {
-  "version": "2.23.0",
-  "build": 2026122807,
+  "version": "2.23.1",
+  "build": 2026122808,
   "released_at": "2026-12-28",
   "notes": [
-    "修复表格、Spotify 歌单和分享链接导入时漏歌或识别错误的问题。",
-    "改善本地歌词匹配、逐字歌词完整性和翻译对齐，修复播放操作问题。"
+    "检查更新时停用反复返回 403 的 GitHub API 线路，旧地址自动切换到可用清单。",
+    "保留官方直连、Pages 和代理镜像，共 8 条清单线路，更新包继续校验。"
   ],
-  "package_url": "app_update_v2.23.0.zip",
-  "sha256": "df19b769187ed820be1b081eec0f63ade6722a232d5617696da9dedee5d6bc11",
-  "size_bytes": 376896,
+  "package_url": "app_update_v2.23.1.zip",
+  "sha256": "c70bdf925698965b033609b7a8c1cb3be523fa10f9a07bb888abddd052f35145",
+  "size_bytes": 376834,
   "android": {
-    "version": "2.23.0",
-    "version_code": 22300,
-    "apk_url": "Music-Android-2.23.0.apk",
+    "version": "2.23.1",
+    "version_code": 22301,
+    "apk_url": "Music-Android-2.23.1.apk",
     "apk_mirrors": [
-      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.0/Music-Android-2.23.0.apk",
-      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.0/Music-Android-2.23.0.apk",
-      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.0/Music-Android-2.23.0.apk",
-      "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.0.apk",
-      "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.0.apk",
-      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.23.0/Music-Android-2.23.0.apk",
-      "https://v6.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.0.apk",
-      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.0/Music-Android-2.23.0.apk",
-      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.23.0.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.0.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.23.0.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.23.0/Music-Android-2.23.0.apk"
+      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk",
+      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk",
+      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk",
+      "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.1.apk",
+      "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.1.apk",
+      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk",
+      "https://v6.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.1.apk",
+      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk",
+      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.23.1.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.1.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.23.1.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk"
     ],
-    "sha256": "48db5787662ac9f11f4a6655fc4bb2ae64aa2cc6b58f4860713514e641363547",
+    "sha256": "949cec64ec7d8cb1ce1b658f4cd1a704d96470946210703f189a00676688fbf3",
     "size_bytes": 3181643,
     "notes": [
-      "代理清单每 10 秒刷新缓存标识，拒绝跳转到停用线路。快速线路失败时给其他线路更多响应时间。",
-      "修复歌单漏歌、旧备份重置音源、播放进度越界和接近结尾恢复播放时的淡出问题。"
+      "检查更新时停用反复返回 403 的 GitHub API 线路，旧地址自动切换到可用清单。",
+      "保留官方直连、Pages 和代理镜像，共 8 条清单线路，更新包继续校验。"
     ]
   }
 }
