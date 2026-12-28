@@ -1,38 +1,38 @@
 {
-  "version": "2.20.0",
-  "build": 2026122804,
+  "version": "2.21.0",
+  "build": 2026122805,
   "released_at": "2026-12-28",
   "notes": [
-    "改善更新线路切换、弱网续传、缓存复用和安装后提示。",
-    "修复歌单文件解析、编辑冲突和本地封面、歌词识别。"
+    "更新时暂避被拒绝或限流的线路，刷新官方清单，末段停滞时更快切换镜像。",
+    "修复歌单导入、搜索建议、艺人曲目、歌词显示和播放操作中的问题。"
   ],
-  "package_url": "app_update_v2.20.0.zip",
-  "sha256": "11b1f68e79a2dffb3645f09a92f797039314e2b070c8147b1220de917b137b29",
-  "size_bytes": 371390,
+  "package_url": "app_update_v2.21.0.zip",
+  "sha256": "d6649e97e45f0c52139f9adcebdfe6278cd5e41476e054d841b3b20ac3f95a6e",
+  "size_bytes": 373803,
   "android": {
-    "version": "2.20.0",
-    "version_code": 22000,
-    "apk_url": "Music-Android-2.20.0.apk",
+    "version": "2.21.0",
+    "version_code": 22100,
+    "apk_url": "Music-Android-2.21.0.apk",
     "apk_mirrors": [
-      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
-      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
-      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
-      "https://quantil.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.20.0.apk",
-      "https://hk.gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
-      "https://gcore.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.20.0.apk",
-      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
-      "https://testingcf.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.20.0.apk",
-      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
-      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.20.0.apk",
-      "https://ghproxy.net/https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.20.0.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.20.0.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.20.0/Music-Android-2.20.0.apk"
+      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
+      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
+      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
+      "https://quantil.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.21.0.apk",
+      "https://gcore.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.21.0.apk",
+      "https://hk.gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
+      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
+      "https://testingcf.jsdelivr.net/gh/tomkit160-png/music-update@main/Music-Android-2.21.0.apk",
+      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
+      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.21.0.apk",
+      "https://ghproxy.net/https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.21.0.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.21.0.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.21.0/Music-Android-2.21.0.apk"
     ],
-    "sha256": "28bbc8477d557dbcc5ea8a0dfddcecff6fc288152e0396504de6175a4c537e2e",
+    "sha256": "e66ca58435fbe692ed8cc9a0f2ef9952296a78e286fbe13fd96a592e2c9af1f1",
     "size_bytes": 3181643,
     "notes": [
-      "改进更新下载和网络切换，保留多线路下载与完整校验。",
+      "改进更新线路选择和限流处理，保留多线路下载与完整校验。",
       "修复播放与资料库操作中的多个问题。"
     ]
   }
