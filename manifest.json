@@ -1,37 +1,37 @@
 {
-  "version": "2.23.2",
-  "build": 2026122901,
+  "version": "2.23.3",
+  "build": 2026122902,
   "released_at": "2026-12-29",
   "notes": [
-    "修复手机「关于艺人」和专辑说明被底栏遮挡的问题，优化大字号、横屏阅读和粘贴文本显示。",
-    "修复播放队列、切歌、返回导航和歌单导入中的多处问题，改善桌面播放器与曲库的稳定性。"
+    "改善搜索建议、专辑信息和歌单导入，修复切换歌曲版本后队列跳回第一首的问题。",
+    "修复桌面歌词刷新后不同步、FLAC 和 Opus 内嵌歌词与封面读取异常，改善手机歌词显示和播放计时。"
   ],
-  "package_url": "app_update_v2.23.2.zip",
-  "sha256": "4cd00ab6f5f4210c6373cf5a9f1a22680c5a3a9107d2b9aa60510eaf441e9d05",
-  "size_bytes": 378946,
+  "package_url": "app_update_v2.23.3.zip",
+  "sha256": "089bbdf7b890cfcd5fa3f24119104c922704875a53ed9371c9b7ca00b4adea97",
+  "size_bytes": 380757,
   "android": {
-    "version": "2.23.2",
-    "version_code": 22302,
-    "apk_url": "Music-Android-2.23.2.apk",
+    "version": "2.23.3",
+    "version_code": 22303,
+    "apk_url": "Music-Android-2.23.3.apk",
     "apk_mirrors": [
-      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk",
-      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk",
-      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk",
-      "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.2.apk",
-      "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.2.apk",
-      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk",
-      "https://v6.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.2.apk",
-      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk",
-      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.23.2.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.2.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.23.2.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk"
+      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.3/Music-Android-2.23.3.apk",
+      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.3/Music-Android-2.23.3.apk",
+      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.3/Music-Android-2.23.3.apk",
+      "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.3.apk",
+      "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.3.apk",
+      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.23.3/Music-Android-2.23.3.apk",
+      "https://v6.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.3.apk",
+      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.3/Music-Android-2.23.3.apk",
+      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.23.3.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.3.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.23.3.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.23.3/Music-Android-2.23.3.apk"
     ],
-    "sha256": "65439fdad2bf19aaebf08284f0bc5715a5c61a6d03e28167c46ed1ab6cb268ba",
+    "sha256": "4a66b4662e3e7abff8197a36e3abef435b9dc13abd867c3303a87ded4e26e876",
     "size_bytes": 3198027,
     "notes": [
-      "修复手机「关于艺人」和专辑说明被底栏遮挡的问题，优化大字号、横屏阅读和粘贴文本显示。",
-      "修复播放队列、切歌、返回导航和歌单导入中的多处问题，改善桌面播放器与曲库的稳定性。"
+      "改善搜索建议、专辑信息和歌单导入，修复切换歌曲版本后队列跳回第一首的问题。",
+      "修复桌面歌词刷新后不同步、FLAC 和 Opus 内嵌歌词与封面读取异常，改善手机歌词显示和播放计时。"
     ]
   }
 }
