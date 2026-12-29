@@ -1,37 +1,37 @@
 {
-  "version": "2.23.1",
-  "build": 2026122808,
-  "released_at": "2026-12-28",
+  "version": "2.23.2",
+  "build": 2026122901,
+  "released_at": "2026-12-29",
   "notes": [
-    "检查更新时停用反复返回 403 的 GitHub API 线路，旧地址自动切换到可用清单。",
-    "保留官方直连、Pages 和代理镜像，共 8 条清单线路，更新包继续校验。"
+    "修复手机「关于艺人」和专辑说明被底栏遮挡的问题，优化大字号、横屏阅读和粘贴文本显示。",
+    "修复播放队列、切歌、返回导航和歌单导入中的多处问题，改善桌面播放器与曲库的稳定性。"
   ],
-  "package_url": "app_update_v2.23.1.zip",
-  "sha256": "c70bdf925698965b033609b7a8c1cb3be523fa10f9a07bb888abddd052f35145",
-  "size_bytes": 376834,
+  "package_url": "app_update_v2.23.2.zip",
+  "sha256": "4cd00ab6f5f4210c6373cf5a9f1a22680c5a3a9107d2b9aa60510eaf441e9d05",
+  "size_bytes": 378946,
   "android": {
-    "version": "2.23.1",
-    "version_code": 22301,
-    "apk_url": "Music-Android-2.23.1.apk",
+    "version": "2.23.2",
+    "version_code": 22302,
+    "apk_url": "Music-Android-2.23.2.apk",
     "apk_mirrors": [
-      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk",
-      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk",
-      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk",
-      "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.1.apk",
-      "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.1.apk",
-      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk",
-      "https://v6.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.1.apk",
-      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk",
-      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.23.1.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.1.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.23.1.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.23.1/Music-Android-2.23.1.apk"
+      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk",
+      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk",
+      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk",
+      "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.2.apk",
+      "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.2.apk",
+      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk",
+      "https://v6.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.2.apk",
+      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk",
+      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.23.2.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.2.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.23.2.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.23.2/Music-Android-2.23.2.apk"
     ],
-    "sha256": "949cec64ec7d8cb1ce1b658f4cd1a704d96470946210703f189a00676688fbf3",
-    "size_bytes": 3181643,
+    "sha256": "65439fdad2bf19aaebf08284f0bc5715a5c61a6d03e28167c46ed1ab6cb268ba",
+    "size_bytes": 3198027,
     "notes": [
-      "检查更新时停用反复返回 403 的 GitHub API 线路，旧地址自动切换到可用清单。",
-      "保留官方直连、Pages 和代理镜像，共 8 条清单线路，更新包继续校验。"
+      "修复手机「关于艺人」和专辑说明被底栏遮挡的问题，优化大字号、横屏阅读和粘贴文本显示。",
+      "修复播放队列、切歌、返回导航和歌单导入中的多处问题，改善桌面播放器与曲库的稳定性。"
     ]
   }
 }
