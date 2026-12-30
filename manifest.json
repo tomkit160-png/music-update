@@ -1,37 +1,37 @@
 {
-  "version": "2.23.6",
-  "build": 2026123002,
+  "version": "2.23.7",
+  "build": 2026123003,
   "released_at": "2026-12-30",
   "notes": [
-    "改善播放缓存、歌单与收藏操作，修复网页搜索、队列和小屏菜单问题。",
-    "修复安卓艺人页曲目合并、专辑分类、曲库搜索和异常时长处理。"
+    "修复手机网页从艺人别名页返回时多停一页的问题，避免输入法确认候选词时误触搜索。",
+    "安卓歌单补全歌曲资料时保留仅包含分秒的时长。"
   ],
-  "package_url": "app_update_v2.23.6.zip",
-  "sha256": "455ca2e28a85304ea5261a2226c80ee1064303fdd25bc36fbc3756218e756f74",
-  "size_bytes": 384854,
+  "package_url": "app_update_v2.23.7.zip",
+  "sha256": "412b773dacce97a831419b65d9e2dae8e2ec61ac95ea391d7f86e236a21fe253",
+  "size_bytes": 385243,
   "android": {
-    "version": "2.23.6",
-    "version_code": 22306,
-    "apk_url": "Music-Android-2.23.6.apk",
+    "version": "2.23.7",
+    "version_code": 22307,
+    "apk_url": "Music-Android-2.23.7.apk",
     "apk_mirrors": [
-      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk",
-      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk",
-      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk",
-      "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.6.apk",
-      "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.6.apk",
-      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk",
-      "https://v6.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.6.apk",
-      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk",
-      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.23.6.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.6.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.23.6.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk"
+      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.7/Music-Android-2.23.7.apk",
+      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.7/Music-Android-2.23.7.apk",
+      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.7/Music-Android-2.23.7.apk",
+      "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.7.apk",
+      "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.7.apk",
+      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.23.7/Music-Android-2.23.7.apk",
+      "https://v6.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.7.apk",
+      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.7/Music-Android-2.23.7.apk",
+      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.23.7.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.7.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.23.7.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.23.7/Music-Android-2.23.7.apk"
     ],
-    "sha256": "d95e755c012cb17c586576151ebbdbefda48185990531c946c751fc30263110f",
+    "sha256": "60685ceb07010fbc97749b78fa77008f1fbd49dae6bcc6299ef5210b5f323292",
     "size_bytes": 3198027,
     "notes": [
-      "改善播放缓存、歌单与收藏操作，修复网页搜索、队列和小屏菜单问题。",
-      "修复安卓艺人页曲目合并、专辑分类、曲库搜索和异常时长处理。"
+      "修复手机网页从艺人别名页返回时多停一页的问题，避免输入法确认候选词时误触搜索。",
+      "安卓歌单补全歌曲资料时保留仅包含分秒的时长。"
     ]
   }
 }
