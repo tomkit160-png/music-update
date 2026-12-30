@@ -1,37 +1,37 @@
 {
-  "version": "2.23.5",
-  "build": 2026123001,
+  "version": "2.23.6",
+  "build": 2026123002,
   "released_at": "2026-12-30",
   "notes": [
-    "改善本地文件保存、导入与播放的准确性。",
-    "修复安卓逐字歌词、翻译对齐、歌单资料合并和歌词校准重置异常。"
+    "改善播放缓存、歌单与收藏操作，修复网页搜索、队列和小屏菜单问题。",
+    "修复安卓艺人页曲目合并、专辑分类、曲库搜索和异常时长处理。"
   ],
-  "package_url": "app_update_v2.23.5.zip",
-  "sha256": "7f51125da58d04967c56fae581b6674829e2636fd8086874146d17201578ab91",
-  "size_bytes": 383535,
+  "package_url": "app_update_v2.23.6.zip",
+  "sha256": "455ca2e28a85304ea5261a2226c80ee1064303fdd25bc36fbc3756218e756f74",
+  "size_bytes": 384854,
   "android": {
-    "version": "2.23.5",
-    "version_code": 22305,
-    "apk_url": "Music-Android-2.23.5.apk",
+    "version": "2.23.6",
+    "version_code": 22306,
+    "apk_url": "Music-Android-2.23.6.apk",
     "apk_mirrors": [
-      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.5/Music-Android-2.23.5.apk",
-      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.5/Music-Android-2.23.5.apk",
-      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.5/Music-Android-2.23.5.apk",
-      "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.5.apk",
-      "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.5.apk",
-      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.23.5/Music-Android-2.23.5.apk",
-      "https://v6.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.5.apk",
-      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.5/Music-Android-2.23.5.apk",
-      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.23.5.apk",
-      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.5.apk",
-      "https://tomkit160-png.github.io/music-update/Music-Android-2.23.5.apk",
-      "https://github.com/tomkit160-png/music-update/releases/download/v2.23.5/Music-Android-2.23.5.apk"
+      "https://cdn.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk",
+      "https://edgeone.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk",
+      "https://v6.gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk",
+      "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.6.apk",
+      "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.6.apk",
+      "https://gh-proxy.com/https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk",
+      "https://v6.gh-proxy.org/https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.6.apk",
+      "https://gh-proxy.org/https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk",
+      "https://raw.bgithub.xyz/tomkit160-png/music-update/main/Music-Android-2.23.6.apk",
+      "https://raw.githubusercontent.com/tomkit160-png/music-update/main/Music-Android-2.23.6.apk",
+      "https://tomkit160-png.github.io/music-update/Music-Android-2.23.6.apk",
+      "https://github.com/tomkit160-png/music-update/releases/download/v2.23.6/Music-Android-2.23.6.apk"
     ],
-    "sha256": "882213f3b4d7fa7cd537e264bc50cd73a6d1b6d933d9716194a97d88db3d9237",
+    "sha256": "d95e755c012cb17c586576151ebbdbefda48185990531c946c751fc30263110f",
     "size_bytes": 3198027,
     "notes": [
-      "改善本地文件保存、导入与播放的准确性。",
-      "修复安卓逐字歌词、翻译对齐、歌单资料合并和歌词校准重置异常。"
+      "改善播放缓存、歌单与收藏操作，修复网页搜索、队列和小屏菜单问题。",
+      "修复安卓艺人页曲目合并、专辑分类、曲库搜索和异常时长处理。"
     ]
   }
 }
